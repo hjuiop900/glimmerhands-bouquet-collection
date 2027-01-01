@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/bouquet.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
